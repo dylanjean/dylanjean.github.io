@@ -1,0 +1,136 @@
+// ─── Career data: each chapter = one island in the 3D world ───
+// Colors drive the island theme + card accent per era.
+const CHAPTERS = [
+  {
+    id: "intro",
+    kicker: "Chapter 00",
+    title: "Dylan Jean",
+    period: "Atlanta, GA · Lead Data Scientist",
+    bullets: [],
+    stats: [
+      { num: "5+", lbl: "Yrs Experience" },
+      { num: "40M+", lbl: "Rows Analyzed" },
+      { num: "12", lbl: "Dashboards Built" },
+    ],
+    island: { type: "hub", color: 0x4cc9f0, height: 0 },
+  },
+  {
+    id: "early",
+    kicker: "Chapter 01",
+    title: "Web Designer — Clinician Help LLC",
+    period: "2017 – 2019 · Atlanta, GA",
+    bullets: [
+      "Designed & launched 15 client websites, delivering revisions on schedule",
+      "Gathered requirements and presented design options to clients",
+    ],
+    stats: [
+      { num: "15", lbl: "Sites Launched" },
+      { num: "2.3", lbl: "Yrs Tenure" },
+    ],
+    island: { type: "design", color: 0xf72585, height: 14 },
+  },
+  {
+    id: "lesedy",
+    kicker: "Chapter 02",
+    title: "Data Analyst Intern — LESEDY LLC",
+    period: "2019 – 2020 · Pennsylvania",
+    bullets: [
+      "Built & audited 30+ Adobe Analytics segments, calculated metrics, virtual report suites",
+      "Created KPI dashboards in Adobe Analytics & Tableau for 10+ clients",
+    ],
+    stats: [
+      { num: "30+", lbl: "Segments Built" },
+      { num: "10+", lbl: "Clients Served" },
+    ],
+    island: { type: "analytics", color: 0xffd60a, height: 20 },
+  },
+  {
+    id: "comcast1",
+    kicker: "Chapter 03",
+    title: "BI Analyst / Analyst II — Comcast",
+    period: "2020 – 2024 · Contract",
+    bullets: [
+      "Delivered 20+ data solutions using SQL, Databricks, Snowflake & Tableau",
+      "Enabled 50 non-technical users to self-serve reporting",
+    ],
+    stats: [
+      { num: "20+", lbl: "Solutions Delivered" },
+      { num: "50", lbl: "Users Enabled" },
+    ],
+    island: { type: "pipeline", color: 0x7209b7, height: 26 },
+  },
+  {
+    id: "comcast2",
+    kicker: "Chapter 04",
+    title: "BI Analyst IV — Comcast",
+    period: "2024 – 2026 · Remote",
+    bullets: [
+      "Analyzed 40M+ rows of network reliability data (Athena, Redshift)",
+      "Built 12 Tableau & Adobe Analytics dashboards for 60+ stakeholders",
+      "Automated Python pipelines, reducing manual effort by 40%",
+      "Consolidated 9 data sources → single source of truth, 99% accuracy",
+    ],
+    stats: [
+      { num: "40M+", lbl: "Rows / Query" },
+      { num: "60+", lbl: "Stakeholders" },
+      { num: "99%", lbl: "Accuracy" },
+    ],
+    island: { type: "network", color: 0x4361ee, height: 32 },
+  },
+  {
+    id: "comcast3",
+    kicker: "Chapter 05",
+    title: "Lead Data Scientist, AI Ops — Comcast",
+    period: "2026 – Present · Atlanta, GA (Hybrid)",
+    bullets: [
+      "AI-driven Ops workflows: Python, LLM agents, tool calling — cut manual review 35%",
+      "Prompt & context frameworks: +12% accuracy, −25% token cost",
+      "15 evaluation & monitoring KPIs for AI workflows",
+      "Evaluated 4 AI tools → est. $150K annual savings",
+    ],
+    stats: [
+      { num: "35%", lbl: "Review Time Cut" },
+      { num: "$150K", lbl: "Annual Savings" },
+      { num: "15", lbl: "AI KPIs Defined" },
+    ],
+    island: { type: "ai", color: 0x06d6a0, height: 38 },
+  },
+  {
+    id: "skills",
+    kicker: "Chapter 06",
+    title: "Technical Arsenal",
+    period: "The full stack of skills",
+    bullets: [
+      "SQL (CTEs, window functions, optimization) · Athena · Redshift/Spectrum · Snowflake · Databricks",
+      "Python (pandas, pipelines) · JavaScript · HTML5 · C++",
+      "LLM prompt & context engineering · multi-agent orchestration · Playwright automation",
+      "Tableau · Power BI · Adobe Analytics · Excel/VBA · KPI development · ETL",
+    ],
+    stats: [],
+    island: { type: "skills", color: 0xff9f1c, height: 30 },
+  },
+  {
+    id: "education",
+    kicker: "Chapter 07",
+    title: "Education & Certifications",
+    period: "Foundations",
+    bullets: [
+      "University of Pennsylvania — Data Analytics & Visualization, GPA 3.6",
+      "Arizona State University — Business Data Analytics, GPA 3.6",
+      "Tableau Certified Data Analyst Cert Prep (2025)",
+      "Machine Learning with Python: Foundations (2026)",
+    ],
+    stats: [],
+    island: { type: "education", color: 0xe63946, height: 24 },
+  },
+  {
+    id: "contact",
+    kicker: "Chapter 08",
+    title: "Let's Build Something",
+    period: "Open to opportunities",
+    bullets: [],
+    stats: [],
+    island: { type: "contact", color: 0x4cc9f0, height: 18 },
+    contact: true,
+  },
+];
